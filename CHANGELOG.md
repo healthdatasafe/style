@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Security
+
+- **Dependencies** (2026-12-11): lockfile updates for postcss, nanoid, picomatch, source-map-js and ws, and an npm
+  `overrides` entry for shell-quote `^1.9.0` (pulled by the dev tools). Fixes the open advisories; the built CSS is
+  unchanged.
+
 ### Changed
 
 - **Licence notice** (2026-11-20, plan 132): `NOTICE` reserves the HDS logos, badge and favicon
